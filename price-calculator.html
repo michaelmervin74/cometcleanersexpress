@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Calculator - Dry Cleaning & Laundry Services McKinney, Prosper, Celina, Allen, Frisco, Plano-Texas | CometCleanersExpress</title>
+    <meta name="description" content="Get instant price estimates for dry cleaning, wash & fold, alterations, and sneaker cleaning services. Calculate your laundry costs before you schedule pickup.">
+    <meta name="keywords" content="dry cleaning price calculator McKinney, wash and fold pricing Frisco, laundry cost estimator Plano, sneaker cleaning price Prosper, alterations cost Celina">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cometcleanersexpress.com/price-calculator.html">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cometcleanersexpress.com/price-calculator.html">
+    <meta property="og:title" content="Price Calculator - Dry Cleaning & Laundry Services | CometCleanersExpress">
+    <meta property="og:description" content="Get instant price estimates for all our cleaning services. Calculate your costs before you schedule pickup.">
+    <meta property="og:image" content="https://cometcleanersexpress.com/assets/images/price-calculator-hero.jpg">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "CometCleanersExpress Price Calculator",
+      "description": "Interactive price calculator for dry cleaning and laundry services",
+      "url": "https://cometcleanersexpress.com/price-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free price calculator tool"
+      }
+    }
+    </script>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="CometCleanersExpress Home">
+                        <img src="../assets/images/logo.svg" alt="CometCleaners Express Logo" class="logo-img">
+                    </a>
+                </div>
+                
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <ul class="nav-menu" id="nav-menu" role="menubar">
+                        <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                        <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+                        <li role="none"><a href="price-calculator.html" role="menuitem" aria-current="page">Pricing</a></li>
+                        <li role="none"><a href="blog.html" role="menuitem">Blog</a></li>
+                        <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                    </ul>
+                    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                        <span class="hamburger"></span>
+                    </button>
+                </nav>
+                
+                <div class="header-actions">
+                    <a href="schedule-pickup.html" class="btn btn-primary">Schedule Pickup</a>
+                    <a href="login.html" class="btn btn-outline">Sign-In /Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+
+        <!-- Price Calculator Hero Section -->
+        <section class="calculator-hero" aria-labelledby="calculator-hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="calculator-hero-title" class="hero-title">Get Instant Price Estimates</h1>
+                    <p class="hero-subtitle">Calculate your cleaning costs before you schedule pickup. Transparent pricing with no hidden fees.</p>
+                    <div class="hero-features">
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span>Instant Results</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span>No Hidden Fees</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span>Accurate Pricing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Price Calculator Section -->
+        <section class="price-calculator section" aria-labelledby="calculator-title">
+            <div class="container">
+                <h2 id="calculator-title" class="section-title">Calculate Your Service Cost</h2>
+                <p class="section-subtitle">Select your service type and enter the details to get an instant price estimate</p>
+                
+                <div class="calculator-container">
+                    <div class="calculator-form">
+                        <form id="price-calculator-form" onsubmit="calculatePrice(event)">
+                            <!-- Service Type Selection -->
+                            <div class="form-group">
+                                <label for="service-type" class="form-label">Service Type *</label>
+                                <select id="service-type" name="service-type" required class="form-select">
+                                    <option value="">Select a service</option>
+                                    <option value="dry-cleaning">Dry Cleaning</option>
+                                    <option value="wash-fold">Wash & Fold</option>
+                                    <option value="alterations">Alterations</option>
+                                    <option value="sneaker-cleaning">Sneaker Cleaning</option>
+                                </select>
+                            </div>
+
+                            <!-- Dynamic Form Fields -->
+                            <div id="dynamic-fields" class="dynamic-fields">
+                                <!-- Fields will be populated based on service type -->
+                            </div>
+
+                            <!-- Additional Options -->
+                            <div class="form-group">
+                                <label class="form-label">Additional Options</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="rush-service" value="rush">
+                                        <span class="checkbox-text">Rush Service (Same Day)</span>
+                                        <span class="checkbox-price">+$5.00</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="special-handling" value="special">
+                                        <span class="checkbox-text">Special Handling (Delicate Items)</span>
+                                        <span class="checkbox-price">+$3.00</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Calculate Button -->
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary btn-large btn-full">Calculate Price</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Price Display -->
+                    <div class="price-display" id="price-display" aria-live="polite" aria-atomic="true">
+                        <div class="price-placeholder">
+                            <svg class="calculator-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                            </svg>
+                            <h3>Your Estimate</h3>
+                            <p>Select a service and enter your details to see pricing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Examples Section -->
+        <section class="pricing-examples" aria-labelledby="examples-title">
+            <div class="container">
+                <h2 id="examples-title" class="section-title">Pricing Examples</h2>
+                <p class="section-subtitle">See sample prices for common items and services</p>
+                
+                <div class="examples-grid">
+                    <!-- Dry Cleaning Examples -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <h3>Dry Cleaning</h3>
+                            <div class="example-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="example-list">
+                            <li>
+                                <span class="item-name">Men's Suit</span>
+                                <span class="item-price">$12.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Dress Shirt</span>
+                                <span class="item-price">$3.50</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Dress Pants</span>
+                                <span class="item-price">$6.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Blouse/Dress</span>
+                                <span class="item-price">$8.00 - $18.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Coat/Jacket</span>
+                                <span class="item-price">$15.00</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Wash & Fold Examples -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <h3>Wash & Fold</h3>
+                            <div class="example-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="example-list">
+                            <li>
+                                <span class="item-name">5 lbs (Small Load)</span>
+                                <span class="item-price">$9.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">10 lbs (Medium Load)</span>
+                                <span class="item-price">$18.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">15 lbs (Large Load)</span>
+                                <span class="item-price">$24.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">25 lbs (Bulk)</span>
+                                <span class="item-price">$35.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">50+ lbs (Family)</span>
+                                <span class="item-price">$70.00+</span>
+                            </li>
+                        </ul>
+                        <div class="example-note">
+                            <p><strong>Volume Discounts:</strong><br>
+                            11-25 lbs: $1.60/lb<br>
+                            26+ lbs: $1.40/lb</p>
+                        </div>
+                    </div>
+
+                    <!-- Alterations Examples -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <h3>Alterations</h3>
+                            <div class="example-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="example-list">
+                            <li>
+                                <span class="item-name">Hem Pants</span>
+                                <span class="item-price">$15.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Hem Dress</span>
+                                <span class="item-price">$20.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Take In (Waist)</span>
+                                <span class="item-price">$25.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Let Out (Waist)</span>
+                                <span class="item-price">$30.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Resize Garment</span>
+                                <span class="item-price">$40.00</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Sneaker Cleaning Examples -->
+                    <div class="example-card">
+                        <div class="example-header">
+                            <h3>Sneaker Cleaning</h3>
+                            <div class="example-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="example-list">
+                            <li>
+                                <span class="item-name">Athletic Sneakers</span>
+                                <span class="item-price">$25.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Casual Sneakers</span>
+                                <span class="item-price">$20.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Designer Sneakers</span>
+                                <span class="item-price">$35.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Restoration Service</span>
+                                <span class="item-price">$45.00</span>
+                            </li>
+                            <li>
+                                <span class="item-name">Premium Materials</span>
+                                <span class="item-price">$40.00+</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Tips Section -->
+        <section class="pricing-tips" aria-labelledby="tips-title">
+            <div class="container">
+                <h2 id="tips-title" class="section-title">Pricing Tips & Information</h2>
+                
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Volume Discounts</h3>
+                        <p>Save more when you order more! Our wash & fold service offers volume discounts starting at 11 pounds.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                        </div>
+                        <h3>No Hidden Fees</h3>
+                        <p>What you see is what you pay. Our pricing is transparent with no surprise charges or hidden costs.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Free Pickup & Delivery</h3>
+                        <p>Convenient pickup and delivery is included free with orders over $25. No extra charges for the service.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                            </svg>
+                        </div>
+                        <h3>Rush Service Available</h3>
+                        <p>Need it faster? Rush service is available for an additional $5 for same-day completion.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="calculator-cta" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 id="cta-title">Ready to Schedule Your Service?</h2>
+                    <p>Got your estimate? Schedule your pickup today and experience our professional cleaning services.</p>
+                    
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary btn-large">Schedule Pickup Now</a>
+                        <a href="contact.html" class="btn btn-secondary btn-large">Ask Questions</a>
+                    </div>
+                    
+                    <div class="cta-features">
+                        <div class="cta-feature">
+                            <svg class="cta-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>Free pickup & delivery</span>
+                        </div>
+                        <div class="cta-feature">
+                            <svg class="cta-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <span>Transparent pricing</span>
+                        </div>
+                        <div class="cta-feature">
+                            <svg class="cta-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span>Satisfaction guaranteed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Action Button (Mobile) -->
+    <a href="contact.html" class="fab" aria-label="Schedule pickup" title="Schedule Pickup">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+        </svg>
+    </a>
+
+    <!-- Floating Promo Modal -->
+    <div id="promo-modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-backdrop" onclick="closePromoModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closePromoModal()" aria-label="Close modal">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </button>
+            
+            <div class="modal-header">
+                <h2 id="modal-title">Get 20% Off Your First Order!</h2>
+                <p>Use code <strong>WELCOME20</strong> when you schedule your first pickup</p>
+            </div>
+            
+            <form class="modal-form" onsubmit="handlePromoSignup(event)">
+                <label for="promo-email" class="visually-hidden">Enter your email address</label>
+                <input type="email" id="promo-email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary btn-full">Get My Discount</button>
+            </form>
+            
+            <p class="modal-footer">By signing up, you agree to receive promotional emails from CometCleanersExpress.</p>
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" onclick="toggleChat()" aria-label="Open chat support">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h4l4 4 4-4h4c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+            </svg>
+        </button>
+        
+        <div class="chat-panel" id="chat-panel" aria-hidden="true">
+            <div class="chat-header">
+                <h3>Need Help?</h3>
+                <button class="chat-close" onclick="toggleChat()" aria-label="Close chat">×</button>
+            </div>
+            <div class="chat-content">
+                <div class="chat-message bot">
+                    <p>Hi! I'm here to help with your dry cleaning and laundry needs. How can I assist you today?</p>
+                </div>
+                <div class="chat-quick-replies">
+                    <button class="quick-reply" onclick="sendQuickReply('schedule')">Schedule Pickup</button>
+                    <button class="quick-reply" onclick="sendQuickReply('pricing')">Check Pricing</button>
+                    <button class="quick-reply" onclick="sendQuickReply('coverage')">Areas Served</button>
+                    <button class="quick-reply" onclick="sendQuickReply('human')">Speak to Human</button>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message..." id="chat-input">
+                <button id="chat-send-btn" aria-label="Send message">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Comet Cleaners Express</h3>
+                    <p class="footer-description">Your trusted dry cleaning and laundry partner in <span class="location-highlight">McKinney, Prosper, Celina, Allen,Frisco, Plano-Texas</span>.</p>
+                    
+                    <div class="footer-contact">
+                        <p><strong>Phone:</strong> <a href="tel:+14692229909">(469) 222-9909</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:mckinneyscomet@cometcleaners.com">mckinneyscomet@cometcleaners.com</a></p>
+                        <p><strong>Address:</strong> 1800 Independence Pkwy STE 140, McKinney, TX 75072</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="/services.html#dry-cleaning">Dry Cleaning</a></li>
+                        <li><a href="/services.html#wash-fold">Wash & Fold</a></li>
+                        <li><a href="/services.html#pickup-delivery">Pickup & Delivery</a></li>
+                        <li><a href="/services.html#alterations">Alterations</a></li>
+                        <li><a href="/services.html#sneaker-cleaning">Sneaker Cleaning</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Schedule Pickup</a></li>
+                        <li><a href="price-calculator.html">Price Calculator</a></li>
+                        <li><a href="contact.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html">Reviews</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Business Hours</h4>
+                    <ul class="footer-hours">
+                        <li>Monday - Friday: 8:00 AM - 7:00 PM</li>
+                        <li>Saturday: 9:00 AM - 5:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                    
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/people/HRVs-Comet-Cleaners-Laundry/61560894675185/?mibextid=wwXIfr&rdid=9bsg4YXg8KOkQvJz&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19B2uiCZCk%2F%3Fmibextid%3DwwXIfr" aria-label="Follow us on Facebook" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.instagram.com/mckinneyscomet/" aria-label="Follow us on Instagram" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://youtube.com/cometcleanersexpress" aria-label="Subscribe to our YouTube" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://api.whatsapp.com/send/?phone=14692229909&text&type=phone_number&app_absent=0" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 Comet Cleaners Express. All rights reserved.</p>
+                    <div class="footer-legal-links">
+                        <a href="contact.html">Privacy Policy</a>
+                        <a href="contact.html">Accessibility</a>
+                        <a href="contact.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/price-calculator.js"></script>
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/performance.js"></script>
+    <script src="../assets/js/analytics.js"></script>
+    <script src="../assets/js/chat.js"></script>
+</body>
+</html>

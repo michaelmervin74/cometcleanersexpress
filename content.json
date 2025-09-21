@@ -1,0 +1,196 @@
+{
+  "site": {
+    "name": "CometCleanersExpress",
+    "tagline": "Your Trusted Dry Cleaning & Laundry Partner in McKinney, Prosper, Celina, Allen, Frisco, Plano-Texas",
+    "description": "Expert services with free pickup & delivery—making laundry simple and convenient.",
+    "phone": "(972) 555-0123",
+    "email": "info@cometcleanersexpress.com",
+    "address": {
+      "street": "123 Main Street",
+      "city": "McKinney",
+      "state": "TX",
+      "zip": "75069"
+    },
+    "hours": {
+      "monday": "8:00 AM - 7:00 PM",
+      "tuesday": "8:00 AM - 7:00 PM", 
+      "wednesday": "8:00 AM - 7:00 PM",
+      "thursday": "8:00 AM - 7:00 PM",
+      "friday": "8:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "social": {
+      "facebook": "https://facebook.com/cometcleanersexpress",
+      "instagram": "https://instagram.com/cometcleanersexpress",
+      "youtube": "https://youtube.com/cometcleanersexpress",
+      "whatsapp": "https://wa.me/19725550123",
+      "tiktok": "https://tiktok.com/@cometcleanersexpress",
+      "twitter": "https://twitter.com/cometcleanersexpress"
+    }
+  },
+  "services": {
+    "dry_cleaning": {
+      "title": "Dry Cleaning",
+      "description": "Premium care for delicate fabrics and garments. Professional dry cleaning services for suits, dresses, silk, wool, and other specialty items that require expert attention.",
+      "price_hint": "Starting at $8 per garment",
+      "features": [
+        "Gentle cleaning for delicate fabrics",
+        "Professional pressing and finishing",
+        "Eco-friendly solvents",
+        "Garment inspection and care"
+      ]
+    },
+    "wash_fold": {
+      "title": "Wash & Fold",
+      "description": "Quick and convenient laundry services for everyday needs. We wash, dry, and fold your clothes to perfection, saving you time and effort.",
+      "price_hint": "Starting at $1.80 per pound",
+      "features": [
+        "Same-day service available",
+        "Separate washing by color",
+        "Professional folding",
+        "Free pickup and delivery"
+      ]
+    },
+    "pickup_delivery": {
+      "title": "Pickup & Delivery",
+      "description": "Flexible scheduling with free local pickup and delivery. We come to you at your convenience, making laundry completely hassle-free.",
+      "price_hint": "Free service with minimum order",
+      "features": [
+        "Flexible scheduling",
+        "Real-time tracking",
+        "Secure handling",
+        "Contactless service"
+      ]
+    },
+    "alterations": {
+      "title": "Custom Alterations",
+      "description": "Expert tailoring and alterations to fit your style perfectly. From simple hem adjustments to complex tailoring work.",
+      "price_hint": "Starting at $15 per alteration",
+      "features": [
+        "Expert tailoring services",
+        "Quick turnaround times",
+        "Perfect fit guarantee",
+        "Professional consultation"
+      ]
+    },
+    "sneaker_cleaning": {
+      "title": "Professional Sneaker Cleaning",
+      "description": "Restore your sneakers to look brand new with our specialized cleaning process for all types of athletic and casual shoes.",
+      "price_hint": "Starting at $25 per pair",
+      "features": [
+        "Specialized cleaning techniques",
+        "Premium materials and products",
+        "Color restoration",
+        "Protective coating application"
+      ]
+    }
+  },
+  "coverage_areas": {
+    "primary": ["McKinney", "Prosper", "Celina", "Allen", "Frisco", "Plano"],
+    "zip_codes": [
+      "75069", "75070", "75071",
+      "75078", "75079",
+      "75009", "75078",
+      "75033", "75034", "75035", "75036",
+      "75023", "75024", "75025", "75026", "75074", "75075", "75082", "75086", "75093", "75094"
+    ]
+  },
+  "pricing": {
+    "wash_fold": {
+      "base_rate": 1.80,
+      "tiers": [
+        {"min": 0, "max": 10, "rate": 1.80, "discount": 0},
+        {"min": 11, "max": 25, "rate": 1.60, "discount": 0.11},
+        {"min": 26, "max": 999, "rate": 1.40, "discount": 0.22}
+      ]
+    },
+    "dry_cleaning": {
+      "suit": 12.00,
+      "dress": {"min": 10.00, "max": 18.00},
+      "shirt": 3.50,
+      "pants": 6.00,
+      "coat": 15.00,
+      "silk_blouse": 8.00
+    },
+    "sneaker_cleaning": {
+      "athletic": 25.00,
+      "casual": 20.00,
+      "premium": 35.00,
+      "restoration": 45.00
+    },
+    "alterations": {
+      "hem_pants": 15.00,
+      "hem_dress": 20.00,
+      "take_in": 25.00,
+      "let_out": 30.00,
+      "resize": 40.00
+    }
+  },
+  "testimonials": [
+    {
+      "name": "Jane D.",
+      "rating": 5,
+      "text": "Fast, reliable, and excellent service! The pickup and delivery is so convenient. My clothes always come back perfectly clean and pressed.",
+      "location": "McKinney, TX"
+    },
+    {
+      "name": "Mark T.",
+      "rating": 5,
+      "text": "I love their pickup & delivery service. Saves me so much time! The team is professional and my clothes always look great.",
+      "location": "Frisco, TX"
+    },
+    {
+      "name": "Sarah K.",
+      "rating": 5,
+      "text": "My clothes always come back spotless. Highly recommend! The dry cleaning service is top-notch and the pricing is very reasonable.",
+      "location": "Plano, TX"
+    },
+    {
+      "name": "David R.",
+      "rating": 5,
+      "text": "Excellent service! They handled my wedding dress cleaning perfectly. Professional, reliable, and the results exceeded my expectations.",
+      "location": "Prosper, TX"
+    },
+    {
+      "name": "Lisa M.",
+      "rating": 5,
+      "text": "The sneaker cleaning service brought my favorite pair back to life! Great value and the team really knows what they're doing.",
+      "location": "Celina, TX"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does your pickup & delivery service work?",
+      "answer": "Simply schedule a pickup time that works for you through our online booking system or by calling us. We'll come to your door, collect your laundry, clean it professionally, and deliver it back to you within 24-48 hours. It's completely contactless and convenient."
+    },
+    {
+      "question": "What areas do you cover?",
+      "answer": "We serve McKinney, Prosper, Celina, Allen, Frisco, Plano and surrounding areas in North Texas. Use our zip code checker to confirm we cover your specific location."
+    },
+    {
+      "question": "How do I track my order?",
+      "answer": "Once you schedule a pickup, you'll receive a confirmation email with tracking information. You can also track your order status in real-time through your online account or by calling our customer service team."
+    },
+    {
+      "question": "What items are included in Wash & Fold?",
+      "answer": "Wash & Fold includes everyday clothing like shirts, pants, underwear, socks, towels, and bed linens. We separate by color and wash according to fabric care instructions. Delicate items requiring special care should use our dry cleaning service."
+    },
+    {
+      "question": "How are delicate items cleaned?",
+      "answer": "Delicate items are professionally dry cleaned using eco-friendly solvents and specialized techniques. Each item is inspected before cleaning, and we follow manufacturer care labels to ensure proper treatment."
+    },
+    {
+      "question": "What are your pricing rates?",
+      "answer": "Our Wash & Fold service starts at $1.80 per pound with volume discounts. Dry cleaning prices vary by item type, starting at $3.50 for shirts and $12 for suits. Use our price calculator for instant estimates."
+    },
+    {
+      "question": "Do you offer same-day service?",
+      "answer": "Yes! We offer same-day service for Wash & Fold orders placed before 10 AM. Dry cleaning typically takes 24-48 hours. Rush service is available for an additional fee."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards, PayPal, and Apple Pay. Payment is processed securely when you schedule your pickup, making the entire process contactless."
+    }
+  ]
+}
